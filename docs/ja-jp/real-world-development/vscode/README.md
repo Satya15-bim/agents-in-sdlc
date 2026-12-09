@@ -1,20 +1,21 @@
 ---
 slug: ja-jp/real-world-development/vscode
-title: "VS Code"
+title: "Visual Studio Code"
+description: "Visual Studio Code と GitHub Codespaces で、カスタム指示、エージェントモード、MCP、カスタムエージェントを使います。"
 authors:
   - geektrainer
 lastUpdated: 2026-06-30
 ---
 
-VS Code の **[GitHub Copilot Chat](https://code.visualstudio.com/docs/copilot/chat/copilot-chat)** を使うと、普段のコードエディターで GitHub Copilot を利用できます。Visual Studio Code (および GitHub Codespaces) で、Copilot Chat のエージェントモードを操作し、MCP を通じて外部ツールを接続し、カスタムエージェントを活用します。すべて IDE を離れずに進められ、Copilot はファイル、ターミナル、問題の全体を把握できます。
+Visual Studio Code の **[GitHub Copilot Chat](https://code.visualstudio.com/docs/copilot/chat/copilot-chat)** を使うと、使い慣れたコードエディターで GitHub Copilot を利用できます。Visual Studio Code と GitHub Codespaces で Copilot Chat のエージェントモードを使い、MCP で外部ツールを接続し、カスタムエージェントを活用します。IDE を離れずに、Copilot がファイル、ターミナル、問題を把握した状態で作業できます。
 
-まずカスタム指示を追加し、Copilot がその指示に従う様子を確認します。次に、エージェントモードを使って UI、データ層、テストにまたがるフィルター機能を構築します。その後、Playwright MCP サーバーを接続し、プルリクエストを作成する前に Copilot にブラウザーを操作させて機能をテストします。最後に、アクセシビリティ作業用のカスタムエージェントをレビューして使い、Copilot の変更を監視し、方向付けながら反復して改善します。すべてエディターを離れずに進められます。
+まずカスタム指示を追加し、Copilot が従うことを確認します。次にエージェントモードで UI、データ層、テストにまたがるフィルター機能を実装します。Playwright MCP サーバーを接続して、プルリクエストを作成する前にブラウザーで機能をテストします。最後に、アクセシビリティ用のカスタムエージェントを確認して使い、エージェントセッションを監視、調整しながら作業を反復します。
 
 ## 演習
 
 | 演習 | トピック | 説明 |
 |----------|-------|-------------|
-| [0. 前提条件][ex0] | セットアップ | リポジトリと codespace を作成します |
+| [0. 前提条件][ex0] | セットアップ | リポジトリと Codespace を作成します |
 | [1. カスタム指示][ex1] | コンテキスト | VS Code でカスタム指示を追加して検証します |
 | [2. エージェントモード][ex2] | コード生成 | エージェントモードでフィルター機能を構築します |
 | [3. Playwright による MCP][ex3] | 外部ツール | Playwright MCP サーバーを使ってブラウザーで機能をテストします |
